@@ -1,3 +1,9 @@
+# 0.30.3
+
+- Foundry 14.371 und dnd5e 6.1.2 nach Quellenprüfung und Nutzer-Praxistest freigegeben.
+- Entsprechende Versionswarnungen entfallen; unbekannte Folgeversionen warnen weiterhin.
+- Exportformate und Testprogramm unverändert.
+
 # 0.30.2
 
 - D&D5e 6.1.1 nach Nutzer-Praxistest freigegeben; entsprechende Login- und Exportwarnung entfällt.
